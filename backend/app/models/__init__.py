@@ -3,5 +3,13 @@ from app.models.user import User
 from app.models.lead import Lead
 from app.models.conversation import Conversation
 from app.models.message import Message
+from app.models.automation import Automation
 
-__all__ = ["Company", "User", "Lead", "Conversation", "Message"]
+__all__ = [
+    "Company",
+    "User",
+    "Lead",
+    "Conversation",
+    "Message",
+    "Automation",
+]
