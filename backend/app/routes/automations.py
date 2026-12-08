@@ -18,6 +18,14 @@ router = APIRouter(
 )
 
 
+ALLOWED_STATUS_TRANSITIONS = {
+    "DRAFT": {"ACTIVE"},
+    "ACTIVE": {"PAUSED", "DISABLED"},
+    "PAUSED": {"ACTIVE"},
+    "DISABLED": set(),
+}
+
+
 def get_company_automation(
     automation_id: int,
     company_id: int,
@@ -39,6 +47,28 @@ def get_company_automation(
         )
 
     return automation
+
+
+def validate_status_transition(
+    current_status: str,
+    new_status: str,
+) -> None:
+    if current_status == new_status:
+        return
+
+    allowed_statuses = ALLOWED_STATUS_TRANSITIONS.get(
+        current_status,
+        set(),
+    )
+
+    if new_status not in allowed_statuses:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail=(
+                f"Invalid automation status transition: "
+                f"{current_status} -> {new_status}"
+            ),
+        )
 
 
 @router.post(
@@ -129,6 +159,7 @@ def update_automation(
 
     update_data = automation_data.model_dump(exclude_unset=True)
 
+    # Validate all fields before modifying the automation.
     for field, value in update_data.items():
         if value is None:
             raise HTTPException(
@@ -136,6 +167,17 @@ def update_automation(
                 detail=f"{field} cannot be null",
             )
 
+    # Validate status transitions before applying any updates.
+    new_status = update_data.get("status")
+
+    if new_status is not None:
+        validate_status_transition(
+            current_status=automation.status,
+            new_status=new_status,
+        )
+
+    # Apply validated updates.
+    for field, value in update_data.items():
         setattr(automation, field, value)
 
     db.commit()
@@ -161,14 +203,19 @@ def delete_automation(
 
     has_follow_ups = (
         db.query(FollowUp.id)
-        .filter(FollowUp.automation_id == automation.id)
+        .filter(
+            FollowUp.automation_id == automation.id,
+        )
         .first()
     )
 
     if has_follow_ups:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail="Automation cannot be deleted because it has follow-ups",
+            detail=(
+                "Automation cannot be deleted "
+                "because it has follow-ups"
+            ),
         )
 
     db.delete(automation)

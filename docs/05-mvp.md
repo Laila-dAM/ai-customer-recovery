@@ -1,325 +1,325 @@
 # MVP — Minimum Viable Product
 
-## 1. Visão Geral
+## 1. Overview
 
-O **MVP (Minimum Viable Product)** do **AI Customer Recovery** representa a primeira versão funcional da plataforma.
+The **MVP (Minimum Viable Product)** of **AI Customer Recovery** represents the first functional version of the platform.
 
-O objetivo do MVP não é construir um sistema completo de CRM ou uma plataforma de automação extremamente complexa.
+The goal of the MVP is not to build a complete CRM system or an extremely complex automation platform.
 
-O objetivo é validar uma hipótese simples:
+The goal is to validate a simple hypothesis:
 
-> **Empresas perdem oportunidades porque muitos leads e clientes deixam de receber acompanhamento adequado após uma interação inicial.**
+> **Companies lose opportunities because many leads and customers do not receive proper follow-up after an initial interaction.**
 
-O MVP deverá demonstrar que é possível:
+The MVP should demonstrate that it is possible to:
 
 ```text
-Identificar oportunidade
+Identify an opportunity
         ↓
-Detectar falta de resposta
+Detect lack of response
         ↓
-Aplicar uma regra
+Apply a rule
         ↓
-Aguardar período
+Wait for a specified period
         ↓
-Gerar follow-up
+Generate a follow-up
         ↓
-Enviar mensagem
+Send a message
         ↓
-Detectar resposta
+Detect a response
         ↓
-Interromper automação
+Stop the automation
         ↓
-Registrar resultado
+Record the result
 ```
 
 ---
 
-# 2. Objetivo do MVP
+# 2. MVP Objective
 
-O MVP deverá criar uma versão pequena, funcional e testável do produto.
+The MVP should create a small, functional, and testable version of the product.
 
-Os principais objetivos são:
+Its main objectives are to:
 
-* validar o problema;
-* validar o fluxo de recuperação;
-* testar automações;
-* testar geração de mensagens com IA;
-* testar integração com comunicação;
-* medir respostas;
-* identificar problemas reais;
-* obter feedback de empresas;
-* validar disposição para utilizar o produto.
-
----
-
-# 3. Hipótese Principal
-
-A hipótese inicial do produto é:
-
-> Empresas possuem leads ou clientes que demonstraram interesse, mas acabam não sendo acompanhados adequadamente por falta de tempo, organização ou processos de follow-up.
-
-O MVP deverá permitir testar essa hipótese na prática.
+* validate the problem;
+* validate the recovery workflow;
+* test automations;
+* test AI-powered message generation;
+* test communication integrations;
+* measure responses;
+* identify real-world problems;
+* obtain feedback from companies;
+* validate users' willingness to adopt the product.
 
 ---
 
-# 4. Problema que o MVP Resolve
+# 3. Main Hypothesis
 
-O MVP será focado principalmente neste cenário:
+The product's initial hypothesis is:
+
+> Companies have leads or customers who have shown interest but are not properly followed up with due to a lack of time, organization, or follow-up processes.
+
+The MVP should make it possible to test this hypothesis in practice.
+
+---
+
+# 4. Problem Solved by the MVP
+
+The MVP will primarily focus on the following scenario:
 
 ```text
-Empresa recebe lead
+Company receives a lead
        ↓
-Lead demonstra interesse
+Lead shows interest
        ↓
-Empresa conversa com lead
+Company communicates with the lead
        ↓
-Lead deixa de responder
+Lead stops responding
        ↓
-Empresa não realiza novo contato
+Company does not follow up
        ↓
-Oportunidade é perdida
+Opportunity is lost
 ```
 
-O sistema deverá transformar esse processo em:
+The system should transform this process into:
 
 ```text
-Empresa recebe lead
+Company receives a lead
        ↓
-Sistema registra interação
+System records the interaction
        ↓
-Lead deixa de responder
+Lead stops responding
        ↓
-Sistema identifica oportunidade
+System identifies an opportunity
        ↓
-Aguarda período configurado
+Waits for the configured period
        ↓
-IA gera follow-up
+AI generates a follow-up
        ↓
-Mensagem é enviada
+Message is sent
        ↓
-Cliente responde?
+Does the customer respond?
     ↙       ↘
-  SIM       NÃO
+  YES       NO
    ↓          ↓
-Interrompe   Novo follow-up
-automação       ↓
-             Limite?
+Stop       New follow-up
+automation     ↓
+             Limit reached?
               ↙ ↘
-            SIM NÃO
+            YES NO
              ↓   ↓
-          Encerra Continua
+           Stop Continue
 ```
 
 ---
 
-# 5. Escopo do MVP
+# 5. MVP Scope
 
-O MVP deverá conter:
+The MVP should include:
 
 ```text
 ┌───────────────────────────────────────┐
 │                 MVP                   │
 ├───────────────────────────────────────┤
 │                                       │
-│  Empresa                              │
+│  Company                              │
 │      ↓                                │
-│  Usuários                             │
+│  Users                                │
 │      ↓                                │
-│  Clientes / Leads                     │
+│  Customers / Leads                    │
 │      ↓                                │
-│  Conversas                            │
+│  Conversations                        │
 │      ↓                                │
-│  Mensagens                            │
+│  Messages                             │
 │      ↓                                │
-│  Automação                            │
+│  Automation                           │
 │      ↓                                │
 │  Follow-up                            │
 │      ↓                                │
-│  IA                                   │
+│  AI                                   │
 │      ↓                                │
-│  Canal de comunicação                 │
+│  Communication Channel                │
 │      ↓                                │
-│  Resposta                             │
+│  Response                             │
 │      ↓                                │
-│  Histórico + Métricas                 │
+│  History + Metrics                    │
 │                                       │
 └───────────────────────────────────────┘
 ```
 
 ---
 
-# 6. Funcionalidades do MVP
+# 6. MVP Features
 
-## 6.1 Cadastro da Empresa
+## 6.1 Company Registration
 
-O usuário deverá conseguir criar uma conta para sua empresa.
+Users should be able to create an account for their company.
 
-Informações mínimas:
+Minimum information:
 
-* nome da empresa;
-* e-mail;
-* telefone;
-* informações básicas.
+* company name;
+* email address;
+* phone number;
+* basic information.
 
-Fluxo:
+Workflow:
 
 ```text
-Cadastro
+Registration
    ↓
-Validação
+Validation
    ↓
-Empresa criada
+Company created
    ↓
-Administrador criado
+Administrator created
    ↓
 Dashboard
 ```
 
 ---
 
-# 7. Autenticação
+# 7. Authentication
 
-O MVP deverá possuir autenticação.
+The MVP should include authentication.
 
-Funcionalidades:
+Features:
 
 * login;
 * logout;
-* sessão autenticada;
-* recuperação de acesso, se implementada;
-* proteção das rotas privadas.
+* authenticated sessions;
+* account recovery, if implemented;
+* protection of private routes.
 
-Fluxo:
+Workflow:
 
 ```text
-E-mail + senha
+Email + password
       ↓
-Validação
+Validation
       ↓
-Credenciais corretas?
+Are the credentials correct?
     ↙       ↘
-  SIM       NÃO
+  YES       NO
    ↓         ↓
-Acesso     Erro
+Access     Error
 ```
 
 ---
 
-# 8. Usuários
+# 8. Users
 
-O MVP deverá permitir pelo menos dois níveis de usuário:
+The MVP should support at least two user roles:
 
 ```text
-Administrador
-Atendente
+Administrator
+Agent
 ```
 
-## Administrador
+## Administrator
 
-Poderá:
+Should be able to:
 
-* gerenciar empresa;
-* gerenciar usuários;
-* gerenciar clientes;
-* configurar automações;
-* visualizar métricas;
-* visualizar histórico.
+* manage the company;
+* manage users;
+* manage customers;
+* configure automations;
+* view metrics;
+* view history.
 
-## Atendente
+## Agent
 
-Poderá:
+Should be able to:
 
-* visualizar clientes;
-* visualizar conversas;
-* atender clientes;
-* assumir conversas.
+* view customers;
+* view conversations;
+* assist customers;
+* take over conversations.
 
 ---
 
-# 9. Clientes e Leads
+# 9. Customers and Leads
 
-O MVP deverá permitir cadastrar clientes e leads.
+The MVP should allow users to register customers and leads.
 
-Dados básicos:
+Basic data:
 
 ```text
-Cliente
+Customer
 ├── ID
-├── Nome
-├── Telefone
-├── E-mail
+├── Name
+├── Phone
+├── Email
 ├── Status
 ├── Tags
-├── Origem
-├── Criado em
-└── Último contato
+├── Source
+├── Created At
+└── Last Contact
 ```
 
 ---
 
-# 10. Status do Lead
+# 10. Lead Status
 
-O MVP poderá utilizar estados simples:
+The MVP may use simple states:
 
 ```text
-NOVO
+NEW
    ↓
-EM_ATENDIMENTO
+IN_PROGRESS
    ↓
-INTERESSADO
+INTERESTED
    ↓
-SEM_RESPOSTA
+NO_RESPONSE
    ↓
 FOLLOW_UP
    ↓
-CONVERTIDO
+CONVERTED
 ```
 
-Também deverão existir estados para:
+The following states should also be available:
 
 ```text
-PERDIDO
-ENCERRADO
+LOST
+CLOSED
 ```
 
 ---
 
-# 11. Conversas
+# 11. Conversations
 
-O MVP deverá armazenar o histórico das conversas.
+The MVP should store conversation history.
 
-Exemplo:
+Example:
 
 ```text
-Cliente
+Customer
   │
-  ├── Mensagem recebida
+  ├── Incoming message
   │
-  ├── Mensagem enviada
+  ├── Outgoing message
   │
-  ├── Mensagem recebida
+  ├── Incoming message
   │
   └── Follow-up
 ```
 
-Cada mensagem deverá possuir informações como:
+Each message should contain information such as:
 
-* conteúdo;
-* data/hora;
-* origem;
-* destino;
-* canal;
+* content;
+* date/time;
+* sender;
+* recipient;
+* channel;
 * status.
 
 ---
 
-# 12. Canal Inicial
+# 12. Initial Communication Channel
 
-O MVP deverá começar com **um único canal de comunicação**.
+The MVP should start with **a single communication channel**.
 
-A arquitetura deverá ser criada de forma desacoplada para permitir outros canais posteriormente.
+The architecture should be designed to remain decoupled, allowing additional channels to be integrated later.
 
-Exemplo:
+Example:
 
 ```text
              AI Customer Recovery
@@ -329,568 +329,568 @@ Exemplo:
                       │
               ┌───────┴───────┐
               ▼               ▼
-          Canal 1          Futuro
+          Channel 1        Future
                               │
-                         E-mail / SMS
+                         Email / SMS
 ```
 
-O primeiro canal deverá ser escolhido de acordo com a viabilidade técnica, custo e validação comercial.
+The first channel should be selected based on technical feasibility, cost, and commercial validation.
 
 ---
 
-# 13. Detecção de Falta de Resposta
+# 13. Detecting Lack of Response
 
-O sistema deverá identificar quando um lead está sem responder.
+The system should identify when a lead has stopped responding.
 
-Exemplo:
+Example:
 
 ```text
-Última mensagem:
-10:00
+Last message:
+10:00 AM
 
-Tempo configurado:
-24 horas
-
-         ↓
-
-10:00 do dia seguinte
+Configured waiting time:
+24 hours
 
          ↓
 
-Cliente não respondeu
+10:00 AM the following day
 
          ↓
 
-Lead elegível para follow-up
+Customer has not responded
+
+         ↓
+
+Lead is eligible for follow-up
 ```
 
 ---
 
-# 14. Automação Principal
+# 14. Main Automation
 
-A primeira automação será:
+The first automation will be:
 
-> **Recuperação de lead sem resposta.**
+> **Recovery of leads who have stopped responding.**
 
-Fluxo:
+Workflow:
 
 ```text
 LEAD
  │
  ▼
-Interação
+Interaction
  │
  ▼
-Sem resposta
+No response
  │
  ▼
-Aguardar
+Wait
  │
  ▼
-Verificar condições
+Check conditions
  │
  ▼
-Gerar mensagem
+Generate message
  │
  ▼
-Enviar
+Send
  │
  ▼
-Aguardar resposta
+Wait for response
  │
  ├───────────────┐
  ▼               ▼
-Responde       Não responde
+Responds       Does not respond
  │               │
  ▼               ▼
-Encerrar       Próximo follow-up
+Stop           Next follow-up
 ```
 
 ---
 
-# 15. Configuração da Automação
+# 15. Automation Configuration
 
-O administrador deverá conseguir configurar pelo menos:
+The administrator should be able to configure at least:
 
-* nome da automação;
-* tempo de espera;
-* número máximo de tentativas;
-* canal;
-* objetivo;
-* ativação/desativação.
+* automation name;
+* waiting time;
+* maximum number of attempts;
+* communication channel;
+* objective;
+* activation/deactivation.
 
-Exemplo:
+Example:
 
 ```text
-Automação:
-Recuperação de Lead
+Automation:
+Lead Recovery
 
-Aguardar:
-24 horas
+Wait:
+24 hours
 
-Máximo:
+Maximum:
 2 follow-ups
 
-Canal:
-Canal inicial
+Channel:
+Initial channel
 
 Status:
-Ativa
+Active
 ```
 
 ---
 
-# 16. Gatilho
+# 16. Trigger
 
-O primeiro gatilho será:
+The first trigger will be:
 
 ```text
-LEAD_SEM_RESPOSTA
+LEAD_NO_RESPONSE
 ```
 
-Exemplo:
+Example:
 
 ```text
-Última interação
+Last interaction
        ↓
-Passou período configurado
+Configured period has elapsed
        ↓
-Nenhuma resposta
+No response received
        ↓
-Gatilho ativado
+Trigger activated
 ```
 
 ---
 
-# 17. Condições
+# 17. Conditions
 
-Antes de executar o follow-up, o sistema deverá verificar condições.
+Before executing a follow-up, the system should check the required conditions.
 
-Exemplo:
+Example:
 
 ```text
 IF
 
-lead está ativo
+lead is active
 
 AND
 
-não respondeu
+has not responded
 
 AND
 
-não está bloqueado
+is not blocked
 
 AND
 
-não existe atendimento humano ativo
+there is no active human support session
 
 AND
 
-limite de tentativas não foi atingido
+the attempt limit has not been reached
 
 THEN
 
-executar follow-up
+execute follow-up
 ```
 
 ---
 
 # 18. Follow-up
 
-Um follow-up representa uma tentativa de reativar a conversa.
+A follow-up represents an attempt to re-engage a conversation.
 
-Exemplo:
+Example:
 
 ```text
 Follow-up #1
       ↓
-Mensagem enviada
+Message sent
       ↓
-Aguardar
+Wait
       ↓
-Cliente respondeu?
+Did the customer respond?
     ↙       ↘
-  SIM       NÃO
+  YES       NO
    ↓          ↓
-Encerra     Follow-up #2
+Stop       Follow-up #2
 ```
 
 ---
 
-# 19. Limite de Tentativas
+# 19. Attempt Limit
 
-O sistema deverá impedir que a automação envie mensagens indefinidamente.
+The system should prevent automations from sending messages indefinitely.
 
-Exemplo:
+Example:
 
 ```text
-Máximo = 2
+Maximum = 2
 
 Follow-up #1
       ↓
 Follow-up #2
       ↓
-Fim
+End
 ```
 
 ---
 
-# 20. Intervalo
+# 20. Interval
 
-O sistema deverá respeitar o intervalo definido.
+The system should respect the configured interval.
 
-Exemplo:
+Example:
 
 ```text
-Dia 1
-Cliente não responde
+Day 1
+Customer does not respond
       ↓
-24 horas
+24 hours
       ↓
 Follow-up #1
       ↓
-48 horas
+48 hours
       ↓
 Follow-up #2
 ```
 
 ---
 
-# 21. Geração de Mensagem com IA
+# 21. AI-Powered Message Generation
 
-A IA deverá gerar ou adaptar a mensagem de follow-up.
+AI should generate or adapt the follow-up message.
 
-Contexto mínimo:
+Minimum context:
 
 ```text
-Nome do cliente
-Última interação
-Interesse
-Objetivo do follow-up
-Tom da mensagem
+Customer name
+Last interaction
+Interest
+Follow-up objective
+Message tone
 ```
 
-Exemplo de entrada conceitual:
+Conceptual input example:
 
 ```text
-Cliente:
+Customer:
 Ana
 
-Interesse:
-Serviço X
+Interest:
+Service X
 
-Última interação:
-"Vou analisar e te retorno."
+Last interaction:
+"I'll review it and get back to you."
 
-Objetivo:
-Retomar conversa
+Objective:
+Resume the conversation
 ```
 
-A IA deverá produzir uma mensagem contextualizada.
+The AI should produce a contextualized message.
 
 ---
 
-# 22. Controle da IA
+# 22. AI Control
 
-A IA não deverá possuir liberdade ilimitada.
+AI should not have unlimited freedom.
 
-A estrutura será:
+The structure will be:
 
 ```text
-                 DADOS
+                 DATA
                    │
                    ▼
-              REGRAS
+                 RULES
                    │
                    ▼
-                  IA
+                   AI
                    │
                    ▼
-              VALIDAÇÃO
+              VALIDATION
                    │
                    ▼
-                 ENVIO
+                  SEND
 ```
 
-A IA será responsável principalmente pela geração e interpretação de mensagens.
+AI will be primarily responsible for generating and interpreting messages.
 
-As regras de negócio permanecerão sob controle do sistema.
+Business rules will remain under the system's control.
 
 ---
 
-# 23. Proteção contra Informações Inventadas
+# 23. Protection Against Fabricated Information
 
-A IA não deverá inventar:
+AI must not invent:
 
-* preços;
-* descontos;
-* horários;
-* produtos;
-* serviços;
-* condições comerciais;
-* informações pessoais;
-* promessas da empresa.
+* prices;
+* discounts;
+* schedules;
+* products;
+* services;
+* commercial terms;
+* personal information;
+* company promises.
 
-Exemplo:
+Example:
 
 ```text
-Informação não existe
+Information is unavailable
        ↓
-IA não deve inventar
+AI must not invent it
        ↓
-Usar resposta segura
-ou
-Encaminhar para humano
+Use a safe response
+or
+Escalate to a human
 ```
 
 ---
 
-# 24. Detecção de Resposta
+# 24. Response Detection
 
-Quando o cliente responder, o sistema deverá identificar a nova mensagem.
+When the customer responds, the system should identify the new message.
 
-Fluxo:
+Workflow:
 
 ```text
-Follow-up enviado
+Follow-up sent
        ↓
-Cliente responde
+Customer responds
        ↓
-Sistema recebe evento
+System receives event
        ↓
-Registra mensagem
+Records message
        ↓
-Identifica conversa
+Identifies conversation
        ↓
-Cancela follow-up pendente
+Cancels pending follow-up
 ```
 
 ---
 
-# 25. Cancelamento Automático
+# 25. Automatic Cancellation
 
-Caso o cliente responda, a automação deverá ser interrompida conforme a regra configurada.
+If the customer responds, the automation should be interrupted according to the configured rule.
 
 ```text
-Follow-up pendente
+Pending follow-up
        ↓
-Cliente responde
+Customer responds
        ↓
-Follow-up cancelado
+Follow-up cancelled
        ↓
-Conversa continua
+Conversation continues
 ```
 
 ---
 
-# 26. Encaminhamento para Humano
+# 26. Human Handoff
 
-Quando a situação exigir atendimento humano, o sistema deverá permitir encaminhamento.
+When a situation requires human assistance, the system should allow the conversation to be handed off.
 
-Exemplo:
+Example:
 
 ```text
-Cliente responde
+Customer responds
        ↓
-IA analisa
+AI analyzes the message
        ↓
-Necessita humano?
+Is human assistance required?
        ↓
-SIM
+YES
        ↓
-Atendente assume
+Agent takes over
        ↓
-Automação interrompida
+Automation interrupted
 ```
 
 ---
 
-# 27. Histórico
+# 27. History
 
-O sistema deverá manter histórico das automações.
+The system should maintain an automation history.
 
-Exemplo:
+Example:
 
 ```text
 Lead #1024
 
-10/09 — Lead criado
-10/09 — Mensagem recebida
-10/09 — Mensagem enviada
-11/09 — Sem resposta
-12/09 — Follow-up #1 enviado
-12/09 — Cliente respondeu
-12/09 — Automação encerrada
+09/10 — Lead created
+09/10 — Incoming message received
+09/10 — Outgoing message sent
+09/11 — No response
+09/12 — Follow-up #1 sent
+09/12 — Customer responded
+09/12 — Automation ended
 ```
 
 ---
 
 # 28. Dashboard
 
-O MVP deverá possuir um dashboard simples.
+The MVP should include a simple dashboard.
 
-Informações principais:
+Main information:
 
 ```text
 ┌────────────────────────────────────┐
-│           DASHBOARD                │
+│             DASHBOARD              │
 ├────────────────────────────────────┤
 │                                    │
-│ Leads            125               │
-│ Follow-ups        87               │
-│ Respostas         31               │
-│ Recuperados       18               │
+│ Leads             125              │
+│ Follow-ups         87              │
+│ Responses          31              │
+│ Recovered          18              │
 │                                    │
 ├────────────────────────────────────┤
 │                                    │
-│ Automações ativas: 3               │
-│ Conversas abertas: 14              │
+│ Active automations: 3              │
+│ Open conversations: 14             │
 │                                    │
 └────────────────────────────────────┘
 ```
 
-Os valores acima são apenas exemplos.
+The values above are examples only.
 
 ---
 
-# 29. Métricas do MVP
+# 29. MVP Metrics
 
-As primeiras métricas serão:
+The initial metrics will be:
 
-## Leads acompanhados
+## Leads Monitored
 
-Quantidade de leads que passaram pelo sistema.
-
----
-
-## Follow-ups enviados
-
-Quantidade de mensagens automáticas enviadas.
+Number of leads that have gone through the system.
 
 ---
 
-## Respostas
+## Follow-ups Sent
 
-Quantidade de leads que responderam após um follow-up.
-
----
-
-## Leads recuperados
-
-Quantidade de oportunidades que voltaram a interagir após uma automação.
+Number of automated messages sent.
 
 ---
 
-## Taxa de resposta
+## Responses
 
-Fórmula:
+Number of leads that responded after a follow-up.
+
+---
+
+## Recovered Leads
+
+Number of opportunities that resumed interaction after an automation.
+
+---
+
+## Response Rate
+
+Formula:
 
 ```text
-Taxa de resposta =
-respostas / follow-ups enviados × 100
+Response Rate =
+responses / follow-ups sent × 100
 ```
 
 ---
 
-## Taxa de recuperação
+## Recovery Rate
 
-Fórmula:
+Formula:
 
 ```text
-Taxa de recuperação =
-leads recuperados / leads elegíveis × 100
+Recovery Rate =
+recovered leads / eligible leads × 100
 ```
 
-Essas métricas deverão ser refinadas após os primeiros testes.
+These metrics should be refined after the first tests.
 
 ---
 
-# 30. Página de Clientes
+# 30. Customers Page
 
-A página deverá permitir:
+The page should allow users to:
 
 ```text
 ┌─────────────────────────────────────────┐
-│ Clientes                                │
+│ Customers                               │
 ├─────────────────────────────────────────┤
-│ Buscar: [____________________]           │
+│ Search: [____________________]          │
 │                                         │
-│ Nome       Status        Último contato │
-│ Ana        Interessado   2 dias         │
-│ João       Sem resposta  3 dias         │
-│ Maria      Convertido    1 dia          │
+│ Name       Status        Last Contact   │
+│ Ana        Interested    2 days ago     │
+│ João       No response   3 days ago     │
+│ Maria      Converted     1 day ago      │
 │                                         │
 └─────────────────────────────────────────┘
 ```
 
 ---
 
-# 31. Página de Conversas
+# 31. Conversations Page
 
-A interface poderá seguir um modelo semelhante:
+The interface may follow a similar layout:
 
 ```text
 ┌──────────────┬──────────────────────────┐
-│ Conversas    │ Conversa                │
+│ Conversations│ Conversation             │
 ├──────────────┤                          │
 │ Ana          │ Ana                      │
 │ João         │                          │
-│ Maria        │ Cliente: Olá             │
-│ Carlos       │ Empresa: Olá!            │
-│              │ Cliente: Tenho interesse │
+│ Maria        │ Customer: Hello          │
+│ Carlos       │ Company: Hello!          │
+│              │ Customer: I'm interested │
 │              │                          │
-│              │ [ Digite uma mensagem ]  │
+│              │ [ Type a message ]       │
 └──────────────┴──────────────────────────┘
 ```
 
 ---
 
-# 32. Página de Automações
+# 32. Automations Page
 
-Exemplo:
+Example:
 
 ```text
 ┌────────────────────────────────────────┐
-│ Automações                             │
+│ Automations                            │
 ├────────────────────────────────────────┤
 │                                        │
-│ Recuperação de Lead       [ATIVA]      │
-│ Espera: 24h                            │
-│ Máximo: 2 tentativas                   │
+│ Lead Recovery             [ACTIVE]     │
+│ Wait: 24h                             │
+│ Maximum: 2 attempts                   │
 │                                        │
-│ Recuperação de Orçamento  [INATIVA]    │
+│ Quote Recovery            [INACTIVE]   │
 │                                        │
 └────────────────────────────────────────┘
 ```
 
 ---
 
-# 33. Criar Automação
+# 33. Creating an Automation
 
-A criação poderá seguir:
+The creation process may follow these steps:
 
 ```text
-1. Nome
+1. Name
       ↓
-2. Gatilho
+2. Trigger
       ↓
-3. Condições
+3. Conditions
       ↓
-4. Tempo de espera
+4. Waiting time
       ↓
-5. Ação
+5. Action
       ↓
-6. Limite
+6. Limit
       ↓
-7. Ativar
+7. Activate
 ```
 
 ---
 
-# 34. Estados da Automação
+# 34. Automation States
 
-Uma automação poderá possuir:
+An automation may have the following states:
 
 ```text
 DRAFT
@@ -899,7 +899,7 @@ PAUSED
 DISABLED
 ```
 
-Fluxo:
+Workflow:
 
 ```text
 DRAFT
@@ -910,7 +910,7 @@ PAUSED
   ↓
 ACTIVE
 
-ou
+or
 
 ACTIVE
   ↓
@@ -919,7 +919,7 @@ DISABLED
 
 ---
 
-# 35. Estados do Follow-up
+# 35. Follow-up States
 
 ```text
 PENDING
@@ -933,7 +933,7 @@ SENT
 RESPONDED
 ```
 
-Também:
+Other possible states:
 
 ```text
 CANCELLED
@@ -944,130 +944,130 @@ FAILED
 
 # 36. Scheduler
 
-O MVP deverá possuir um mecanismo responsável por verificar ações programadas.
+The MVP should include a mechanism responsible for checking scheduled actions.
 
-Fluxo:
+Workflow:
 
 ```text
 Scheduler
     │
     ▼
-Busca follow-ups vencidos
+Finds overdue follow-ups
     │
     ▼
-Verifica condições
+Checks conditions
     │
     ▼
-Executa ação
+Executes action
     │
     ▼
-Registra resultado
+Records result
 ```
 
 ---
 
-# 37. Processamento Assíncrono
+# 37. Asynchronous Processing
 
-Quando necessário, processos poderão ser executados em background.
+When necessary, processes may run in the background.
 
-Exemplo:
+Example:
 
 ```text
 API
  │
  ▼
-Fila
+Queue
  │
- ├── Gerar IA
+ ├── Generate AI content
  │
- ├── Enviar mensagem
+ ├── Send message
  │
- └── Processar evento
+ └── Process event
 ```
 
-Isso evita que operações demoradas bloqueiem requisições da aplicação.
+This prevents time-consuming operations from blocking application requests.
 
 ---
 
 # 38. Multi-Tenancy
 
-Mesmo no MVP, a estrutura deverá considerar múltiplas empresas.
+Even in the MVP, the architecture should support multiple companies.
 
-Exemplo:
+Example:
 
 ```text
-                    SISTEMA
+                    SYSTEM
                        │
           ┌────────────┼────────────┐
           ▼            ▼            ▼
-      Empresa A    Empresa B    Empresa C
+      Company A    Company B    Company C
           │            │            │
-       Dados A      Dados B      Dados C
+       Data A       Data B       Data C
 ```
 
-Cada registro deverá estar associado à empresa correspondente.
+Each record should be associated with its corresponding company.
 
 ---
 
-# 39. Isolamento de Dados
+# 39. Data Isolation
 
-Regra fundamental:
+Fundamental rule:
 
 ```text
-Empresa A
+Company A
    ↓
-Pode acessar somente dados A
+Can only access Company A data
 
-Empresa B
+Company B
    ↓
-Pode acessar somente dados B
+Can only access Company B data
 ```
 
-Uma empresa nunca deverá conseguir consultar dados de outra empresa.
+One company must never be able to access another company's data.
 
 ---
 
-# 40. Segurança do MVP
+# 40. MVP Security
 
-O MVP deverá implementar pelo menos:
+The MVP should implement at least:
 
-* autenticação;
-* autorização;
-* hash de senhas;
-* validação de entrada;
-* proteção de rotas;
-* isolamento por empresa;
-* variáveis de ambiente;
-* proteção de credenciais;
-* logs controlados.
+* authentication;
+* authorization;
+* password hashing;
+* input validation;
+* route protection;
+* company-level data isolation;
+* environment variables;
+* credential protection;
+* controlled logging.
 
 ---
 
-# 41. Privacidade
+# 41. Privacy
 
-O MVP deverá considerar princípios de proteção de dados.
+The MVP should consider data protection principles.
 
-Prioridades:
+Priorities:
 
 ```text
-Coletar somente o necessário
+Collect only necessary data
         ↓
-Controlar acesso
+Control access
         ↓
-Proteger dados
+Protect data
         ↓
-Controlar retenção
+Manage retention
         ↓
-Permitir tratamento de solicitações
+Allow requests to be handled
 ```
 
-A implementação definitiva das obrigações legais deverá ser validada conforme o contexto real de uso.
+The definitive implementation of legal obligations should be validated according to the actual usage context.
 
 ---
 
-# 42. Banco de Dados Inicial
+# 42. Initial Database
 
-As principais entidades previstas são:
+The main planned entities are:
 
 ```text
 Company
@@ -1089,11 +1089,11 @@ Company
 
 ---
 
-# 43. Entidades Principais
+# 43. Main Entities
 
 ## Company
 
-Representa uma empresa.
+Represents a company.
 
 ```text
 Company
@@ -1110,7 +1110,7 @@ Company
 
 ## User
 
-Representa um usuário.
+Represents a user.
 
 ```text
 User
@@ -1129,7 +1129,7 @@ User
 
 ## Customer
 
-Representa um cliente ou lead.
+Represents a customer or lead.
 
 ```text
 Customer
@@ -1148,7 +1148,7 @@ Customer
 
 ## Conversation
 
-Representa uma conversa.
+Represents a conversation.
 
 ```text
 Conversation
@@ -1165,7 +1165,7 @@ Conversation
 
 ## Message
 
-Representa uma mensagem.
+Represents a message.
 
 ```text
 Message
@@ -1182,7 +1182,7 @@ Message
 
 ## Automation
 
-Representa uma automação.
+Represents an automation.
 
 ```text
 Automation
@@ -1201,7 +1201,7 @@ Automation
 
 ## FollowUp
 
-Representa uma execução de follow-up.
+Represents a follow-up execution.
 
 ```text
 FollowUp
@@ -1220,7 +1220,7 @@ FollowUp
 
 ## Event
 
-Representa um evento do sistema.
+Represents a system event.
 
 ```text
 Event
@@ -1235,9 +1235,9 @@ Event
 
 ---
 
-# 44. API Inicial
+# 44. Initial API
 
-Endpoints conceituais:
+Conceptual endpoints:
 
 ```text
 POST   /auth/login
@@ -1272,13 +1272,13 @@ GET    /events
 GET    /dashboard
 ```
 
-Os endpoints definitivos serão definidos durante a documentação da API.
+The final endpoints will be defined during API documentation.
 
 ---
 
-# 45. Arquitetura Inicial
+# 45. Initial Architecture
 
-Arquitetura conceitual:
+Conceptual architecture:
 
 ```text
                     FRONTEND
@@ -1289,27 +1289,27 @@ Arquitetura conceitual:
         ┌──────────────┼───────────────┐
         │              │               │
         ▼              ▼               ▼
-     Database      Automation        IA
-        │           Engine             │
+     Database      Automation         AI
+        │            Engine             │
         │              │               │
         │              ▼               │
-        │          Scheduler            │
+        │          Scheduler           │
         │              │               │
         └──────────────┼───────────────┘
                        ▼
                 Message Service
                        │
                        ▼
-                Canal externo
+                External Channel
 ```
 
 ---
 
-# 46. Separação de Responsabilidades
+# 46. Separation of Responsibilities
 
-O sistema deverá evitar colocar toda a lógica em um único componente.
+The system should avoid placing all business logic in a single component.
 
-Exemplo:
+Example:
 
 ```text
 Controller
@@ -1323,7 +1323,7 @@ Repository
 Database
 ```
 
-Para IA:
+For AI:
 
 ```text
 Automation
@@ -1333,7 +1333,7 @@ AI Service
 LLM Provider
 ```
 
-Para comunicação:
+For communication:
 
 ```text
 Automation
@@ -1345,9 +1345,9 @@ Channel Provider
 
 ---
 
-# 47. Tecnologias Previstas
+# 47. Planned Technologies
 
-Uma implementação inicial poderá utilizar:
+An initial implementation may use:
 
 ```text
 Frontend
@@ -1363,384 +1363,384 @@ Backend
 Database
 └── PostgreSQL
 
-Infraestrutura
+Infrastructure
 ├── Docker
 └── Linux
 
-IA
-└── API de modelo de linguagem
+AI
+└── Language model API
 
-Versionamento
+Version Control
 └── Git + GitHub
 ```
 
-As tecnologias poderão ser alteradas conforme decisões técnicas e necessidades do produto.
+Technologies may change according to technical decisions and product needs.
 
 ---
 
-# 48. O que NÃO será desenvolvido no MVP
+# 48. What Will NOT Be Developed in the MVP
 
-Para evitar aumento excessivo de escopo, ficam inicialmente fora:
+To prevent excessive scope expansion, the following features are initially out of scope:
 
 ```text
-❌ CRM completo
-❌ Aplicativo mobile nativo
-❌ IA de voz
-❌ Agentes totalmente autônomos
-❌ RAG complexo
+❌ Complete CRM
+❌ Native mobile application
+❌ Voice AI
+❌ Fully autonomous agents
+❌ Complex RAG
 ❌ Marketplace
-❌ White-label completo
-❌ Dezenas de integrações
-❌ Sistema financeiro completo
-❌ Contabilidade
+❌ Complete white-label solution
+❌ Dozens of integrations
+❌ Complete financial system
+❌ Accounting
 ❌ ERP
-❌ Analytics avançado
-❌ Campanhas massivas
-❌ Programa de afiliados
-❌ Automação para todos os segmentos
+❌ Advanced analytics
+❌ Mass campaigns
+❌ Affiliate program
+❌ Automation for every industry
 ```
 
 ---
 
-# 49. MVP versus Futuro
+# 49. MVP vs. Future
 
-| Funcionalidade               | MVP | Futuro |
-| ---------------------------- | --: | -----: |
-| Empresas                     |   ✓ |      ✓ |
-| Usuários                     |   ✓ |      ✓ |
-| Clientes                     |   ✓ |      ✓ |
-| Leads                        |   ✓ |      ✓ |
-| Conversas                    |   ✓ |      ✓ |
-| Follow-up                    |   ✓ |      ✓ |
-| IA                           |   ✓ |      ✓ |
-| Scheduler                    |   ✓ |      ✓ |
-| Dashboard básico             |   ✓ |      ✓ |
-| Métricas básicas             |   ✓ |      ✓ |
-| Multi-tenancy                |   ✓ |      ✓ |
-| Segurança                    |   ✓ |      ✓ |
-| WhatsApp/outro canal inicial |   ✓ |      ✓ |
-| E-mail                       |   — |      ✓ |
-| SMS                          |   — |      ✓ |
-| CRM completo                 |   — |      ✓ |
-| IA de voz                    |   — |      ✓ |
-| Agentes avançados            |   — |      ✓ |
-| RAG                          |   — |      ✓ |
-| Billing                      |   — |      ✓ |
-| Marketplace                  |   — |      ✓ |
-| White-label                  |   — |      ✓ |
+| Feature | MVP | Future |
+| --- | ---: | ---: |
+| Companies | ✓ | ✓ |
+| Users | ✓ | ✓ |
+| Customers | ✓ | ✓ |
+| Leads | ✓ | ✓ |
+| Conversations | ✓ | ✓ |
+| Follow-up | ✓ | ✓ |
+| AI | ✓ | ✓ |
+| Scheduler | ✓ | ✓ |
+| Basic dashboard | ✓ | ✓ |
+| Basic metrics | ✓ | ✓ |
+| Multi-tenancy | ✓ | ✓ |
+| Security | ✓ | ✓ |
+| WhatsApp / initial channel | ✓ | ✓ |
+| Email | — | ✓ |
+| SMS | — | ✓ |
+| Complete CRM | — | ✓ |
+| Voice AI | — | ✓ |
+| Advanced agents | — | ✓ |
+| RAG | — | ✓ |
+| Billing | — | ✓ |
+| Marketplace | — | ✓ |
+| White-label | — | ✓ |
 
 ---
 
-# 50. Critérios de Aceitação do MVP
+# 50. MVP Acceptance Criteria
 
-O MVP será considerado funcional quando o seguinte fluxo puder ser executado:
+The MVP will be considered functional when the following workflow can be executed:
 
 ```text
-1. Empresa criada
+1. Company created
         ↓
-2. Usuário autenticado
+2. User authenticated
         ↓
-3. Lead cadastrado
+3. Lead registered
         ↓
-4. Conversa registrada
+4. Conversation recorded
         ↓
-5. Lead deixa de responder
+5. Lead stops responding
         ↓
-6. Scheduler identifica condição
+6. Scheduler identifies the condition
         ↓
-7. Automação é acionada
+7. Automation is triggered
         ↓
-8. IA gera mensagem
+8. AI generates a message
         ↓
-9. Mensagem passa pelas validações
+9. Message passes validation
         ↓
-10. Mensagem é enviada
+10. Message is sent
         ↓
-11. Cliente responde
+11. Customer responds
         ↓
-12. Sistema registra resposta
+12. System records the response
         ↓
-13. Follow-up pendente é cancelado
+13. Pending follow-up is cancelled
         ↓
-14. Automação é encerrada
+14. Automation is ended
         ↓
-15. Resultado aparece no histórico
+15. Result appears in the history
 ```
 
 ---
 
-# 51. Cenário de Teste Principal
+# 51. Main Test Scenario
 
-## Cenário
+## Scenario
 
-Um lead demonstra interesse, deixa de responder e depois responde ao follow-up.
+A lead shows interest, stops responding, and then responds to a follow-up.
 
-### Dados
+### Data
 
 ```text
 Lead:
 Ana
 
 Status:
-INTERESSADO
+INTERESTED
 
-Última interação:
-Hoje às 10:00
+Last interaction:
+Today at 10:00 AM
 
-Regra:
-Aguardar 24 horas
+Rule:
+Wait 24 hours
 
-Máximo:
+Maximum:
 2 follow-ups
 ```
 
-### Execução
+### Execution
 
 ```text
-Dia 1 — 10:00
-Cliente conversa com empresa
+Day 1 — 10:00 AM
+Customer communicates with the company
         ↓
-Cliente para de responder
+Customer stops responding
 ```
 
 ```text
-Dia 2 — 10:00
-Scheduler verifica
+Day 2 — 10:00 AM
+Scheduler checks
         ↓
-24 horas passaram
+24 hours have passed
         ↓
-Lead elegível
+Lead is eligible
 ```
 
 ```text
-Dia 2 — 10:01
-IA gera mensagem
+Day 2 — 10:01 AM
+AI generates a message
         ↓
-Sistema valida
+System validates it
         ↓
-Mensagem enviada
+Message is sent
 ```
 
 ```text
-Dia 2 — 10:20
-Cliente responde
+Day 2 — 10:20 AM
+Customer responds
         ↓
-Sistema registra resposta
+System records the response
         ↓
-Follow-up cancelado
+Follow-up cancelled
         ↓
-Automação encerrada
+Automation ended
 ```
 
 ---
 
-# 52. Cenário de Falha
+# 52. Failure Scenario
 
-Caso a mensagem não possa ser enviada:
+If the message cannot be sent:
 
 ```text
 Follow-up
     ↓
-Tentativa de envio
+Send attempt
     ↓
-Falha
+Failure
     ↓
-Registrar erro
+Record error
     ↓
-Retry conforme política
+Retry according to policy
     ↓
-Falha novamente?
+Failure again?
     ↓
-Registrar falha definitiva
+Record permanent failure
 ```
 
-O sistema não deverá considerar uma mensagem como enviada quando o provedor confirmar uma falha.
+The system must not consider a message sent when the provider confirms that sending has failed.
 
 ---
 
-# 53. Cenário de Opt-Out
+# 53. Opt-Out Scenario
 
-Caso o cliente solicite não receber mais comunicações:
+If the customer requests to stop receiving communications:
 
 ```text
-Cliente solicita interrupção
+Customer requests to stop communications
         ↓
-Sistema registra evento
+System records the event
         ↓
-Cliente recebe status apropriado
+Customer receives the appropriate status
         ↓
-Novas mensagens automáticas são bloqueadas
+New automated messages are blocked
 ```
 
-O comportamento deverá ser compatível com as regras de comunicação e requisitos legais aplicáveis.
+The behavior should comply with applicable communication rules and legal requirements.
 
 ---
 
-# 54. Cenário de Atendimento Humano
+# 54. Human Support Scenario
 
 ```text
-Cliente responde
+Customer responds
        ↓
-Sistema identifica necessidade de humano
+System identifies the need for human assistance
        ↓
-Conversa marcada para atendimento
+Conversation marked for human support
        ↓
-Atendente assume
+Agent takes over
        ↓
-Automação interrompida
+Automation interrupted
 ```
 
 ---
 
-# 55. Métricas de Validação do MVP
+# 55. MVP Validation Metrics
 
-Além das métricas do sistema, o MVP deverá ser avaliado por indicadores de produto.
+In addition to system metrics, the MVP should be evaluated using product indicators.
 
-## Indicadores técnicos
+## Technical Indicators
 
-* quantidade de automações executadas;
-* quantidade de mensagens enviadas;
-* taxa de falha;
-* quantidade de respostas processadas;
-* tempo de processamento;
-* erros de integração.
+* number of automations executed;
+* number of messages sent;
+* failure rate;
+* number of responses processed;
+* processing time;
+* integration errors.
 
-## Indicadores de uso
+## Usage Indicators
 
-* empresas cadastradas;
-* empresas ativas;
-* automações criadas;
-* leads acompanhados;
-* follow-ups utilizados;
-* usuários ativos.
+* registered companies;
+* active companies;
+* automations created;
+* leads monitored;
+* follow-ups used;
+* active users.
 
-## Indicadores de resultado
+## Outcome Indicators
 
-* respostas após follow-up;
-* oportunidades recuperadas;
-* conversões atribuídas;
-* percepção de valor pelo cliente.
+* responses after follow-up;
+* recovered opportunities;
+* attributed conversions;
+* customer-perceived value.
 
 ---
 
-# 56. Perguntas que o MVP Deve Responder
+# 56. Questions the MVP Should Answer
 
-O MVP deverá ajudar a responder:
+The MVP should help answer the following questions:
 
 ```text
-1. O problema realmente existe?
+1. Does the problem actually exist?
 
-2. Empresas possuem leads sem acompanhamento?
+2. Do companies have leads that are not properly followed up with?
 
-3. Empresas aceitariam automatizar o follow-up?
+3. Would companies be willing to automate follow-ups?
 
-4. Mensagens personalizadas aumentam a interação?
+4. Do personalized messages increase engagement?
 
-5. A IA gera mensagens suficientemente úteis?
+5. Does AI generate sufficiently useful messages?
 
-6. O fluxo automático é confiável?
+6. Is the automated workflow reliable?
 
-7. Empresas conseguem configurar o sistema?
+7. Can companies configure the system?
 
-8. O sistema economiza tempo?
+8. Does the system save time?
 
-9. O sistema recupera oportunidades?
+9. Does the system recover opportunities?
 
-10. Empresas pagariam por essa solução?
+10. Would companies pay for this solution?
 ```
 
 ---
 
-# 57. Validação com Empresas
+# 57. Validation with Companies
 
-O MVP deverá ser testado inicialmente com poucas empresas.
+The MVP should initially be tested with a small number of companies.
 
-Fluxo:
+Workflow:
 
 ```text
 MVP
  ↓
-Primeira empresa
+First company
  ↓
-Uso real
+Real-world usage
  ↓
 Feedback
  ↓
-Correções
+Improvements
  ↓
-Segunda empresa
+Second company
  ↓
-Comparação
+Comparison
  ↓
-Melhoria
+Refinement
 ```
 
-O objetivo inicial não será atingir grande quantidade de clientes.
+The initial goal will not be to reach a large number of customers.
 
-O objetivo será descobrir se o problema, solução e fluxo possuem valor real.
+The goal will be to discover whether the problem, solution, and workflow provide real value.
 
 ---
 
-# 58. Estratégia de Desenvolvimento
+# 58. Development Strategy
 
-A implementação deverá seguir pequenos incrementos.
+Implementation should follow small, incremental steps.
 
 ```text
-Fase 1
-Projeto
+Phase 1
+Project
    ↓
-Fase 2
-Banco
+Phase 2
+Database
    ↓
-Fase 3
-Autenticação
+Phase 3
+Authentication
    ↓
-Fase 4
-Clientes
+Phase 4
+Customers
    ↓
-Fase 5
-Conversas
+Phase 5
+Conversations
    ↓
-Fase 6
-Automações
+Phase 6
+Automations
    ↓
-Fase 7
+Phase 7
 Scheduler
    ↓
-Fase 8
-IA
+Phase 8
+AI
    ↓
-Fase 9
-Canal
+Phase 9
+Channel
    ↓
-Fase 10
+Phase 10
 Dashboard
    ↓
-Fase 11
-Testes
+Phase 11
+Testing
    ↓
-Fase 12
-Deploy
+Phase 12
+Deployment
 ```
 
 ---
 
-# 59. Ordem de Implementação
+# 59. Implementation Order
 
-## Etapa 1 — Estrutura
+## Step 1 — Structure
 
-* criar repositório;
-* configurar backend;
-* configurar frontend;
-* configurar ambiente;
-* configurar Git;
-* configurar Docker.
+* create repository;
+* configure backend;
+* configure frontend;
+* configure environment;
+* configure Git;
+* configure Docker.
 
 ---
 
-## Etapa 2 — Banco
+## Step 2 — Database
 
-Implementar:
+Implement:
 
 ```text
 Company
@@ -1755,152 +1755,152 @@ Event
 
 ---
 
-## Etapa 3 — Autenticação
+## Step 3 — Authentication
 
-Implementar:
+Implement:
 
-* cadastro;
+* registration;
 * login;
-* autenticação;
-* autorização;
-* proteção de rotas.
+* authentication;
+* authorization;
+* route protection.
 
 ---
 
-## Etapa 4 — Clientes
+## Step 4 — Customers
 
-Implementar:
+Implement:
 
-* criação;
-* edição;
-* listagem;
-* consulta;
-* status.
-
----
-
-## Etapa 5 — Conversas
-
-Implementar:
-
-* criação;
-* mensagens;
-* histórico;
-* status.
+* creation;
+* editing;
+* listing;
+* retrieval;
+* status management.
 
 ---
 
-## Etapa 6 — Automação
+## Step 5 — Conversations
 
-Implementar:
+Implement:
 
-* criação;
-* configuração;
-* ativação;
-* desativação;
-* gatilhos;
-* condições.
+* creation;
+* messages;
+* history;
+* status management.
 
 ---
 
-## Etapa 7 — Follow-up
+## Step 6 — Automation
 
-Implementar:
+Implement:
 
-* criação;
-* agendamento;
-* limite;
-* cancelamento;
-* histórico.
+* creation;
+* configuration;
+* activation;
+* deactivation;
+* triggers;
+* conditions.
 
 ---
 
-## Etapa 8 — Scheduler
+## Step 7 — Follow-up
 
-Implementar:
+Implement:
+
+* creation;
+* scheduling;
+* attempt limits;
+* cancellation;
+* history.
+
+---
+
+## Step 8 — Scheduler
+
+Implement:
 
 ```text
-Buscar tarefas
+Find tasks
       ↓
-Verificar horário
+Check schedule
       ↓
-Validar condições
+Validate conditions
       ↓
-Executar
+Execute
       ↓
-Registrar resultado
+Record result
 ```
 
 ---
 
-## Etapa 9 — IA
+## Step 9 — AI
 
-Implementar:
+Implement:
 
-* integração com modelo;
-* geração de mensagens;
-* contexto;
-* validação;
-* limites;
-* tratamento de erros.
+* model integration;
+* message generation;
+* context management;
+* validation;
+* usage limits;
+* error handling.
 
 ---
 
-## Etapa 10 — Comunicação
+## Step 10 — Communication
 
-Implementar o primeiro canal escolhido.
+Implement the first selected channel.
 
-Estrutura:
+Structure:
 
 ```text
 Message Service
       ↓
 Provider
       ↓
-API externa
+External API
 ```
 
 ---
 
-## Etapa 11 — Respostas
+## Step 11 — Responses
 
-Implementar:
+Implement:
 
-* recebimento de mensagens;
+* message reception;
 * webhooks;
-* registro;
-* identificação de conversa;
-* cancelamento de follow-up.
+* message recording;
+* conversation identification;
+* follow-up cancellation.
 
 ---
 
-## Etapa 12 — Dashboard
+## Step 12 — Dashboard
 
-Implementar:
+Implement:
 
 * leads;
 * follow-ups;
-* respostas;
-* recuperações;
-* automações.
+* responses;
+* recoveries;
+* automations.
 
 ---
 
-## Etapa 13 — Testes
+## Step 13 — Testing
 
-Criar:
+Create:
 
-* testes unitários;
-* testes de integração;
-* testes de automação;
-* testes de segurança;
-* testes de integração externa.
+* unit tests;
+* integration tests;
+* automation tests;
+* security tests;
+* external integration tests.
 
 ---
 
-## Etapa 14 — Deploy
+## Step 14 — Deployment
 
-Preparar:
+Prepare:
 
 ```text
 Frontend
@@ -1911,260 +1911,260 @@ Database
    ↓
 Scheduler / Worker
    ↓
-Serviços externos
+External Services
 ```
 
 ---
 
-# 60. Backlog Inicial
+# 60. Initial Backlog
 
-## 🔴 Prioridade Alta
+## 🔴 High Priority
 
 ```text
-[ ] Criar estrutura do projeto
-[ ] Configurar banco
-[ ] Criar Company
-[ ] Criar User
-[ ] Implementar autenticação
-[ ] Criar Customer
-[ ] Criar Conversation
-[ ] Criar Message
-[ ] Criar Automation
-[ ] Criar FollowUp
-[ ] Criar Event
-[ ] Implementar regras
-[ ] Implementar Scheduler
-[ ] Integrar IA
-[ ] Integrar canal inicial
-[ ] Detectar respostas
-[ ] Cancelar follow-ups
-[ ] Implementar isolamento de empresas
+[ ] Create project structure
+[ ] Configure database
+[ ] Create Company
+[ ] Create User
+[ ] Implement authentication
+[ ] Create Customer
+[ ] Create Conversation
+[ ] Create Message
+[ ] Create Automation
+[ ] Create FollowUp
+[ ] Create Event
+[ ] Implement business rules
+[ ] Implement Scheduler
+[ ] Integrate AI
+[ ] Integrate initial channel
+[ ] Detect responses
+[ ] Cancel follow-ups
+[ ] Implement company data isolation
 ```
 
 ---
 
-## 🟡 Prioridade Média
+## 🟡 Medium Priority
 
 ```text
 [ ] Dashboard
-[ ] Métricas
+[ ] Metrics
 [ ] Tags
 [ ] Templates
-[ ] Filtros
-[ ] Notificações
-[ ] Logs avançados
+[ ] Filters
+[ ] Notifications
+[ ] Advanced logs
 ```
 
 ---
 
-## 🟢 Futuro
+## 🟢 Future
 
 ```text
 [ ] Billing
-[ ] E-mail
+[ ] Email
 [ ] SMS
 [ ] CRM
-[ ] IA de voz
-[ ] Agentes
+[ ] Voice AI
+[ ] Agents
 [ ] RAG
 [ ] Marketplace
 [ ] White-label
-[ ] API pública
+[ ] Public API
 ```
 
 ---
 
-# 61. Definição de Pronto
+# 61. Definition of Done
 
-Uma funcionalidade será considerada pronta quando:
+A feature will be considered complete when:
 
 ```text
-Código implementado
+Code implemented
       ↓
-Validação realizada
+Validation performed
       ↓
-Teste criado quando aplicável
+Test created when applicable
       ↓
-Erro tratado
+Errors handled
       ↓
-Documentação atualizada
+Documentation updated
       ↓
-Commit realizado
+Commit created
 ```
 
 ---
 
-# 62. Critérios Técnicos
+# 62. Technical Criteria
 
-Antes de considerar o MVP concluído:
+Before considering the MVP complete:
 
 ```text
-✓ Aplicação executa corretamente
-✓ Banco funciona
-✓ Autenticação funciona
-✓ Empresas estão isoladas
-✓ Clientes podem ser cadastrados
-✓ Conversas são registradas
-✓ Automação pode ser configurada
-✓ Scheduler executa tarefas
-✓ IA gera mensagens
-✓ Mensagens podem ser enviadas
-✓ Respostas são registradas
-✓ Follow-ups são cancelados corretamente
-✓ Falhas são registradas
-✓ Testes principais passam
-✓ Variáveis sensíveis não estão no Git
-✓ Documentação está atualizada
+✓ Application runs correctly
+✓ Database works
+✓ Authentication works
+✓ Companies are isolated
+✓ Customers can be registered
+✓ Conversations are recorded
+✓ Automations can be configured
+✓ Scheduler executes tasks
+✓ AI generates messages
+✓ Messages can be sent
+✓ Responses are recorded
+✓ Follow-ups are cancelled correctly
+✓ Failures are recorded
+✓ Main tests pass
+✓ Sensitive environment variables are not committed to Git
+✓ Documentation is up to date
 ```
 
 ---
 
-# 63. Critérios de Produto
+# 63. Product Criteria
 
-O MVP também deverá permitir verificar:
+The MVP should also make it possible to verify that:
 
 ```text
-✓ Empresa entende o funcionamento
-✓ Empresa consegue configurar o fluxo
-✓ Automação economiza trabalho manual
-✓ Mensagens são úteis
-✓ Cliente consegue responder normalmente
-✓ Atendente consegue assumir conversa
-✓ Empresa consegue visualizar resultados
+✓ The company understands how the system works
+✓ The company can configure the workflow
+✓ Automation reduces manual work
+✓ Messages are useful
+✓ Customers can respond normally
+✓ Agents can take over conversations
+✓ The company can view results
 ```
 
 ---
 
-# 64. Resultado Esperado
+# 64. Expected Outcome
 
-Ao final do MVP, deverá existir um sistema capaz de executar este fluxo real:
+At the end of the MVP, there should be a system capable of executing the following real-world workflow:
 
 ```text
-                    EMPRESA
+                    COMPANY
                        │
                        ▼
-                    LEAD
+                     LEAD
                        │
                        ▼
-                  CONVERSA
+                 CONVERSATION
                        │
                        ▼
-               SEM RESPOSTA
+                  NO RESPONSE
                        │
                        ▼
-                  DETECÇÃO
+                   DETECTION
                        │
                        ▼
-                  AUTOMAÇÃO
+                  AUTOMATION
                        │
                        ▼
-                     IA
+                      AI
                        │
                        ▼
-                FOLLOW-UP
+                  FOLLOW-UP
                        │
                        ▼
-                MENSAGEM
+                    MESSAGE
                        │
                  ┌─────┴─────┐
                  ▼           ▼
-              RESPOSTA    SEM RESPOSTA
+              RESPONSE   NO RESPONSE
                  │           │
                  ▼           ▼
-             HUMANO       NOVA TENTATIVA
+              HUMAN      NEW ATTEMPT
                  │           │
                  └─────┬─────┘
                        ▼
-                    RESULTADO
+                    RESULT
                        │
                        ▼
-                   MÉTRICAS
+                    METRICS
 ```
 
 ---
 
-# 65. Limitações Conhecidas
+# 65. Known Limitations
 
-O MVP não deverá ser tratado como produto final.
+The MVP should not be treated as a final product.
 
-Possíveis limitações:
+Possible limitations include:
 
-* poucos canais;
-* regras simples;
-* métricas básicas;
-* IA limitada a tarefas específicas;
-* poucas integrações;
-* interface inicial;
-* ausência de funcionalidades avançadas;
-* necessidade de configuração manual;
-* capacidade limitada de escala inicial.
+* limited communication channels;
+* simple rules;
+* basic metrics;
+* AI restricted to specific tasks;
+* few integrations;
+* initial user interface;
+* lack of advanced features;
+* need for manual configuration;
+* limited initial scaling capacity.
 
-Essas limitações são aceitáveis enquanto o objetivo for validar o produto.
+These limitations are acceptable as long as the objective is product validation.
 
 ---
 
-# 66. Evolução Após o MVP
+# 66. Evolution After the MVP
 
-Após a validação, a evolução poderá seguir:
+After validation, the product may evolve through the following stages:
 
 ```text
 MVP
  ↓
-Melhoria do fluxo
+Workflow improvements
  ↓
-Mais automações
+More automations
  ↓
-Mais canais
+More channels
  ↓
-Mais integrações
+More integrations
  ↓
 Analytics
  ↓
-Planos
+Plans
  ↓
-Cobrança
+Billing
  ↓
-Escala
+Scaling
 ```
 
 ---
 
-# 67. Possíveis Novas Automações
+# 67. Possible New Automations
 
-Depois da primeira automação, o sistema poderá evoluir para:
+After the first automation, the system may evolve to support:
 
 ```text
-Recuperação de lead
+Lead recovery
         ↓
-Recuperação de orçamento
+Quote recovery
         ↓
-Reativação de cliente
+Customer reactivation
         ↓
-Lembrete de atendimento
+Customer service reminders
         ↓
-Pós-atendimento
+Post-service follow-up
         ↓
-Reativação de cliente inativo
+Inactive customer reactivation
         ↓
-Recuperação de oportunidade
+Opportunity recovery
 ```
 
-Todas essas automações deverão reutilizar a infraestrutura principal.
+All these automations should reuse the core infrastructure.
 
 ---
 
-# 68. Arquitetura Evolutiva
+# 68. Evolving Architecture
 
-O objetivo é evitar criar uma aplicação específica para apenas um fluxo.
+The goal is to avoid creating an application designed for only one workflow.
 
-A estrutura deverá permitir:
+The structure should support:
 
 ```text
                 Automation Engine
                        │
        ┌───────────────┼────────────────┐
        ▼               ▼                ▼
-   Lead Recovery   Budget Recovery   Customer Reactivation
+   Lead Recovery   Quote Recovery   Customer Reactivation
        │               │                │
        └───────────────┼────────────────┘
                        ▼
@@ -2172,115 +2172,115 @@ A estrutura deverá permitir:
                        │
             ┌──────────┼──────────┐
             ▼          ▼          ▼
-         Canal A    Canal B    Canal C
+         Channel A  Channel B  Channel C
 ```
 
-Assim, novas automações poderão reutilizar componentes existentes.
+This will allow new automations to reuse existing components.
 
 ---
 
-# 69. Princípios do MVP
+# 69. MVP Principles
 
-O desenvolvimento deverá seguir estes princípios:
+Development should follow these principles:
 
-## 1. Resolver um problema específico
+## 1. Solve a Specific Problem
 
-Não tentar construir um sistema que faça tudo.
+Do not try to build a system that does everything.
 
-## 2. Começar pequeno
+## 2. Start Small
 
-Implementar somente o necessário para validar a hipótese.
+Implement only what is necessary to validate the hypothesis.
 
-## 3. Automação controlada
+## 3. Controlled Automation
 
-A IA não deverá controlar indiscriminadamente o sistema.
+AI should not have unrestricted control over the system.
 
-## 4. Segurança desde o início
+## 4. Security from the Beginning
 
-Isolamento de empresas e proteção de dados fazem parte do MVP.
+Company data isolation and data protection are part of the MVP.
 
-## 5. Arquitetura preparada para crescimento
+## 5. Architecture Prepared for Growth
 
-O código inicial deverá permitir evolução sem complexidade desnecessária.
+The initial codebase should allow future development without unnecessary complexity.
 
-## 6. Medir resultados
+## 6. Measure Results
 
-O sistema deverá registrar dados que permitam avaliar o funcionamento da solução.
+The system should record data that makes it possible to evaluate how well the solution works.
 
-## 7. Feedback real
+## 7. Real Feedback
 
-O produto deverá evoluir com base no uso real.
+The product should evolve based on actual usage.
 
 ---
 
-# 70. Definição Final do MVP
+# 70. Final MVP Definition
 
-O **AI Customer Recovery MVP** será uma plataforma capaz de:
+The **AI Customer Recovery MVP** will be a platform capable of:
 
 ```text
-CADASTRAR EMPRESAS
+REGISTER COMPANIES
         ↓
-CADASTRAR LEADS
+REGISTER LEADS
         ↓
-REGISTRAR CONVERSAS
+RECORD CONVERSATIONS
         ↓
-IDENTIFICAR LEADS SEM RESPOSTA
+IDENTIFY LEADS WITH NO RESPONSE
         ↓
-ACIONAR AUTOMAÇÕES
+TRIGGER AUTOMATIONS
         ↓
-AGENDAR FOLLOW-UPS
+SCHEDULE FOLLOW-UPS
         ↓
-GERAR MENSAGENS COM IA
+GENERATE AI-POWERED MESSAGES
         ↓
-ENVIAR MENSAGENS
+SEND MESSAGES
         ↓
-DETECTAR RESPOSTAS
+DETECT RESPONSES
         ↓
-CANCELAR AUTOMAÇÕES
+CANCEL AUTOMATIONS
         ↓
-ENCAMINHAR PARA HUMANOS
+HAND OFF TO HUMANS
         ↓
-REGISTRAR HISTÓRICO
+RECORD HISTORY
         ↓
-MEDIR RESULTADOS
+MEASURE RESULTS
 ```
 
-O foco inicial será **recuperar oportunidades que poderiam ser perdidas por falta de follow-up**, mantendo a arquitetura suficientemente genérica para posteriormente atender diferentes tipos de empresas e diferentes processos de recuperação.
+The initial focus will be **recovering opportunities that could be lost due to a lack of follow-up**, while keeping the architecture sufficiently generic to support different types of companies and recovery workflows in the future.
 
 ---
 
-# 71. Resumo
+# 71. Summary
 
 ```text
 ┌─────────────────────────────────────────┐
 │             AI CUSTOMER RECOVERY        │
 ├─────────────────────────────────────────┤
 │                                         │
-│  Entrada                                │
+│  Input                                  │
 │     ↓                                   │
-│  Lead / Cliente                         │
+│  Lead / Customer                        │
 │     ↓                                   │
-│  Interação                              │
+│  Interaction                            │
 │     ↓                                   │
-│  Sem resposta                           │
+│  No response                            │
 │     ↓                                   │
-│  Regra                                  │
+│  Rule                                   │
 │     ↓                                   │
 │  Scheduler                              │
 │     ↓                                   │
-│  IA                                     │
+│  AI                                     │
 │     ↓                                   │
 │  Follow-up                              │
 │     ↓                                   │
-│  Comunicação                            │
+│  Communication                          │
 │     ↓                                   │
-│  Resposta                               │
+│  Response                               │
 │     ↓                                   │
-│  Humano / Nova tentativa                │
+│  Human / New attempt                    │
 │     ↓                                   │
-│  Resultado                              │
+│  Result                                 │
 │                                         │
 └─────────────────────────────────────────┘
 ```
 
-**O MVP não precisa ser grande. Precisa ser funcional, mensurável e capaz de validar o problema e a solução.**
+**The MVP does not need to be large. It needs to be functional, measurable, and capable of validating both the problem and the solution.**
