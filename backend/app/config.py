@@ -1,3 +1,4 @@
+
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -11,6 +12,8 @@ class Settings(BaseSettings):
     secret_key: str = Field(min_length=32)
     algorithm: str = "HS256"
     access_token_expire_minutes: int = Field(default=30, gt=0)
+
+    follow_up_interval_seconds: int = Field(default=60, gt=0)
 
     model_config = SettingsConfigDict(
         env_file=".env",
