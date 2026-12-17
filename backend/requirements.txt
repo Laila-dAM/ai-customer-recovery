@@ -21,3 +21,5 @@ cffi==2.1.1
 pycparser==3.11
 PyJWT==2.15.1
 alembic==1.20.1
+
+google-genai==3.6.1

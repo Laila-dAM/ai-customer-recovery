@@ -1,5 +1,5 @@
 
-from pydantic import Field
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -14,6 +14,9 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = Field(default=30, gt=0)
 
     follow_up_interval_seconds: int = Field(default=60, gt=0)
+
+    gemini_api_key: SecretStr | None = None
+    gemini_model: str = "gemini-3.8-flash"
 
     model_config = SettingsConfigDict(
         env_file=".env",
